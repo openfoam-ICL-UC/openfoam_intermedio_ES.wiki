@@ -2,13 +2,13 @@
 
 ## 1. Modificación de solver existente para incorporar medio poroso
 
-> ### [(a) Introducción a OpenFOAM y flujo de trabajo]()
+> ### [(a) ]()
 
-> ### [(b) Convección forzada de calor 3-D no estacionaria]()
+> ### [(b) ]()
 
 ## 2. Modificación de solver para incorporar sistema reaccionante en medio poroso
 
-> ### [(a) Post‐procesamiento de resultados con ParaView y functionObjects de OpenFOAM]()
+> ### [(a) ]()
 
 
 
