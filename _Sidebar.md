@@ -6,7 +6,7 @@
 
 > ### [(b) Convección forzada de calor 3-D no estacionaria]()
 
-## 2. Posprocesamiento de resultados 3-D en OpenFOAM
+## 2. Modificación de solver para incorporar sistema reaccionante en medio poroso
 
 > ### [(a) Post‐procesamiento de resultados con ParaView y functionObjects de OpenFOAM]()
 
