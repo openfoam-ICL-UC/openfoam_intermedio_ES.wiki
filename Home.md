@@ -5,16 +5,18 @@ Aquí encontraras la documentación de las sesiones del curso, inlcuyendo docume
 Este taller tiene dos sesiones. A continuación se resume cada sesión con sus respectivos objetivos de aprendizaje:
 
 #### Sesión 1: Modificación de solver existente para incorporar medio poroso
-1. 
-2. 
-3. 
+1. Compilación de solver con configuracion definida por usuario a partir de un solver OpenFOAM.
+2. Generación de dominio fisico y grilla para medio poroso utilizando funcionalidad TopoSet.
+3. Creación de header files adicionales para configurarion de solver con configuracion definida por usuario.
+4. Modificación de ecuación de momentum para simular de flujo en medio libre y poroso.
 
 #### Sesión 2: Modificación de solver para incorporar sistema reaccionante en medio poroso
 1. 
 2.
 3.
+4.
 
 ## Autores:
 Catalina Pino Muñoz, Research Associate, Earth Science and Engineering Department, Imperial College London
 
-Felipe Huerta, Profesor, Departamento de Ingeniería Química y Bioprocesos, Pontificia Universidad Católica de Chile
+Felipe Huerta, Profesor Asistente, Departamento de Ingeniería Química y Bioprocesos, Pontificia Universidad Católica de Chile
