@@ -1,0 +1,18 @@
+# [Workshop Intermedio de OpenFOAM para la Ingeniería Química]()
+
+## 1. Introducción al Método de Volúmenes Finitos en OpenFOAM
+
+> ### [(a) Introducción a OpenFOAM y flujo de trabajo]()
+
+> ### [(b) Convección forzada de calor 3-D no estacionaria]()
+
+## 2. Posprocesamiento de resultados 3-D en OpenFOAM
+
+> ### [(a) Post‐procesamiento de resultados con ParaView y functionObjects de OpenFOAM]()
+
+
+
+
+
+
+
