@@ -1,6 +1,6 @@
 # [Workshop Intermedio de OpenFOAM para la Ingeniería Química](https://github.com/openfoam-ICL-UC/openfoam_intermedio_ES/wiki)
 
-## 1. Introducción al Método de Volúmenes Finitos en OpenFOAM
+## 1. Modificación de solver existente para incorporar medio poroso
 
 > ### [(a) Introducción a OpenFOAM y flujo de trabajo]()
 
